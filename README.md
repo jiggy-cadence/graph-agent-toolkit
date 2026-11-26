@@ -1,3 +1,5 @@
+> **Finished, read-only.** This repository is archived; current work is at https://github.com/weiscadence.
+
 # graph-agent-toolkit
 
 An MCP server that gives AI agents **live, reasoned** access to on-chain data via
